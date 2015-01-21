@@ -28,3 +28,15 @@ http://dl.google.com/android/adt/adt-bundle-linux-x86_64-20140702.zip
 最后一行添加  
 `-Dorg.eclipse.swt.browser.DefaultType=mozilla`  
 注意，要在终端启动`./eclipse`
+
+### Adroid NDK 的问题（对于要跑C层的app）
+不使用NDK编译是无法生成动态库的，执行apk会有问题。  
+  
+
+准备Android NDK, 我用的是android-ndk-r9d。  
+安装使用说明略过...  
+GAClient for Android 的依赖文件在all-in-one中并没有给出，在官网上提供了依赖包：  
+      [deps.android.7z](http://gaminganywhere.org/dl/android/deps.android.7z)  
+解压后，将里面的include 和 lib 文件夹放入ga/android/jni下（我把share也放进去了，虽然薛少说不必）。  
+完了之后就可以make了，在项目根目录执行`ndk-build`，生成动态库文件。  
+ADT导入，ok！
