@@ -1,4 +1,4 @@
-Welcome to the BluetoothChat wiki!
+# Welcome to the BluetoothChat wiki!
 
 ### 首次Android应用开发，环境如下
 * **UbuntuKylin14**
